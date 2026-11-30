@@ -14,7 +14,9 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - les rapports et
 =======
 - les articles,
+<<<<<<< HEAD
 - les rapportsss et
+=======
 - les rapportss ets
 >>>>>>> 1e9f06c5120402604fd835b3bdc3ad5e5b72a08a
 >>>>>>> 168d11076ed107037169dbf15bb67a8f02d313e3
