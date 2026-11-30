@@ -13,5 +13,8 @@ Ce format n’est **pas une obligation**, mais il offre les **avantages** suivan
 - les articless,
 - les rapports et
 =======
+- les articles,
+- les rapportss et
+>>>>>>> 168d11076ed107037169dbf15bb67a8f02d313e3
 - la documentation.
 - *Compatible* avec de nombreux éditeurs de texte et utilisable sur différentes plateformes.
